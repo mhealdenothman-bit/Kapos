@@ -1,0 +1,5 @@
+kingbot.db
+*.db
+.env
+__pycache__/
+*.py[cod]
